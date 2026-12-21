@@ -3,7 +3,7 @@
 
 package:
   name: r-rcppnumerical
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6e3717669ecbf3ed10fee3919630cd4899d6f534fee0ad9fedb9d4b006034e81
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
